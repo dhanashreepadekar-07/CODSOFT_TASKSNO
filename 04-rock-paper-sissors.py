@@ -25,9 +25,9 @@ while True:
     if user_choice == computer_choice:
         print("It's a tie buddy!")
 
-    elif (user_choice == 1 and computer_choice == 3) or \
-         (user_choice == 2 and computer_choice == 1) or\
-         (user_choice == 3 and computer_choice == 2):
+    elif (user_choice == "1" and computer_choice == "3") or \
+         (user_choice == "2" and computer_choice == "1") or\
+         (user_choice == "3" and computer_choice == "2"):
         print("You win buddy!")
         user_score += 1
 
