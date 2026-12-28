@@ -30,3 +30,4 @@ elif choice == "4":
 
 else:
     print("Enter a valid choice")
+print("Calculated sucessfully.")
